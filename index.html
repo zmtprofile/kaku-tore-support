@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>書くトレ (Kaku-Tore) — Support</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf9fc;
+    --fg: #1c1b1f;
+    --muted: #5c5a63;
+    --accent: #4b4a99;
+    --card: #ffffff;
+    --border: #e3e1e8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131218;
+      --fg: #ece9f1;
+      --muted: #a8a4b3;
+      --accent: #b3b1ff;
+      --card: #1c1b24;
+      --border: #322f3d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", sans-serif;
+    line-height: 1.7;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .app-icon {
+    font-size: 56px;
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 1.5rem;
+    margin: 0 0 4px;
+  }
+  .tagline {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+  h2 {
+    font-size: 1.05rem;
+    margin: 0 0 12px;
+    color: var(--accent);
+  }
+  h2 .en {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  p {
+    margin: 0 0 12px;
+  }
+  p:last-child {
+    margin-bottom: 0;
+  }
+  .lang-block + .lang-block {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+  .lang-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin: 0 0 6px;
+  }
+  a {
+    color: var(--accent);
+    word-break: break-word;
+  }
+  ul {
+    margin: 0;
+    padding-left: 1.2em;
+  }
+  li {
+    margin-bottom: 8px;
+  }
+  li:last-child {
+    margin-bottom: 0;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    margin-top: 32px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="app-icon">書</div>
+    <h1>書くトレ (Kaku-Tore)</h1>
+    <p class="tagline">Kanji handwriting recovery practice / 漢字の書き取り復習アプリ</p>
+  </header>
+
+  <section>
+    <h2>お問い合わせ <span class="en">Contact / Support</span></h2>
+    <div class="lang-block">
+      <p class="lang-label">日本語</p>
+      <p>不具合のご報告やご質問、ご要望などは、以下のメールアドレスまでお気軽にご連絡ください。</p>
+      <p><a href="mailto:devc57765@gmail.com">devc57765@gmail.com</a></p>
+    </div>
+    <div class="lang-block">
+      <p class="lang-label">English</p>
+      <p>For bug reports, questions, or feature requests, please reach out by email:</p>
+      <p><a href="mailto:devc57765@gmail.com">devc57765@gmail.com</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>よくある質問 <span class="en">FAQ</span></h2>
+    <div class="lang-block">
+      <p class="lang-label">日本語</p>
+      <ul>
+        <li><strong>辞書アプリですか？</strong> いいえ。書くトレは辞書アプリでも、新しい漢字を学ぶためのアプリでもありません。すでに読める漢字を、手で正しく書けるように練習するためのアプリです。</li>
+        <li><strong>データはどこに保存されますか？</strong> 学習の進捗はすべて端末内に保存され、外部サーバーには送信されません。</li>
+        <li><strong>オフラインで使えますか？</strong> はい。手書き認識は端末内で処理されるため、練習中のインターネット接続は不要です。</li>
+      </ul>
+    </div>
+    <div class="lang-block">
+      <p class="lang-label">English</p>
+      <ul>
+        <li><strong>Is this a dictionary app?</strong> No. 書くトレ is not a dictionary and not an app for learning brand-new kanji — it's built to help you recover the ability to handwrite kanji you already recognize.</li>
+        <li><strong>Where is my data stored?</strong> All learning progress stays on your device; nothing is sent to an external server.</li>
+        <li><strong>Does it work offline?</strong> Yes. Handwriting recognition runs entirely on-device, so no internet connection is needed to practice.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 書くトレ (Kaku-Tore)
+  </footer>
+</main>
+</body>
+</html>
